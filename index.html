@@ -3,524 +3,1078 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>FitTech Lab - Programa de Treinos Inteligentes</title>
+    <title>FitTech Lab — Programa de Treinos Periodizados</title>
     <meta
       name="description"
-      content="FitTech Lab é um programa de treinos inteligentes que une treino estruturado, acompanhamento por dados e tecnologia para atletas e entusiastas que querem performance com consistência."
+      content="O FitTech Lab é um programa de treinos com periodização real, acompanhamento por métricas e metodologia de alta performance para quem já treina e quer evoluir de verdade."
     />
-
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Sora:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
   </head>
 
   <body>
+
+    <!-- TOPBAR -->
+    <div class="topbar">
+      <div class="container topbar-inner">
+        <span class="topbar-dot"></span>
+        <span class="topbar-msg">Turma 2025.2 aberta, vagas limitadas para esta edição</span>
+        <a href="#planos" class="topbar-link">Garantir vaga ›</a>
+      </div>
+    </div>
+
+    <!-- BARRA DE PROGRESSO DE SCROLL -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
     <!-- HEADER -->
-    <header class="header">
+    <header class="header" id="header">
       <div class="container header-inner">
         <a href="#topo" class="brand">
-          <div class="brand-mark">FT</div>
+          <svg class="brand-mark-svg" viewBox="0 0 38 22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="2,17 7,11 11,5 15,10 19,3 24,8 29,5 36,7"/>
+          </svg>
           <div class="brand-text">
             <span class="brand-title">FitTech Lab</span>
             <span class="brand-subtitle">Performance guiada por dados</span>
           </div>
         </a>
 
-        <button class="nav-toggle" aria-label="Abrir menu">
+        <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
           <span></span><span></span><span></span>
         </button>
 
-        <nav class="nav">
+        <nav class="nav" id="mainNav">
           <a href="#sobre">Sobre</a>
           <a href="#como-funciona">Como funciona</a>
-          <a href="#para-quem">Para quem é</a>
+          <a href="#programa">Programa</a>
           <a href="#planos">Planos</a>
           <a href="#faq">FAQ</a>
         </nav>
 
-        <a href="#planos" class="btn btn-outline header-cta">Quero entrar</a>
+        <a href="#planos" class="btn btn-primary header-cta">Garantir vaga</a>
       </div>
     </header>
 
     <main id="topo">
-      <!-- HERO -->
+
+      <!-- ===================== HERO ===================== -->
       <section class="hero">
         <div class="container hero-grid">
+
           <div class="hero-text" data-animate="fade-up">
-            <p class="hero-tag">Programa de Treinos Inteligentes</p>
+            <div class="hero-badge">
+              <span class="badge-dot"></span>
+              Turma 2025.2, vagas abertas
+            </div>
+
             <h1>
-              Treinos intensos,
-              <span class="gradient-text">dados precisos</span>, resultados
-              reais.
+              Você treina duro.<br />
+              <span class="gradient-text">O problema é que talvez esteja treinando errado.</span>
             </h1>
+
             <p class="hero-subtitle">
-              O FitTech Lab une metodologia de treino, tecnologia e
-              acompanhamento para você evoluir em performance sem treinar no
-              escuro. Estrutura pensada para quem leva resultado a sério.
+              O FitTech Lab é um programa de treinos com periodização real, acompanhamento por métricas e estrutura pensada pra quem já treina faz um tempo mas sente que parou de evoluir. Sem fórmula mágica, sem suplemento obrigatório, sem aquela promessa que você mesmo já sabe que não fecha.
             </p>
 
             <div class="hero-actions">
-              <a href="#planos" class="btn btn-primary">
-                Garantir minha vaga
+              <a href="#planos" class="btn btn-primary btn-large">
+                Quero entrar no programa
               </a>
-              <a href="#como-funciona" class="btn btn-ghost">
+              <a href="#como-funciona" class="btn btn-ghost btn-large">
                 Ver como funciona
               </a>
             </div>
 
-            <div class="hero-meta">
-              <span>• Treinos estruturados por período</span>
-              <span>• Monitoramento de métricas-chave</span>
-              <span>• Suporte em comunidade</span>
-            </div>
-
-            <div class="hero-badges">
-              <span>Turma limitada</span>
-              <span>Acesso por 6 meses</span>
-              <span>Foco em performance, não moda</span>
+            <div class="hero-trust">
+              <div class="trust-avatars">
+                <div class="avatar av1">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M6 20v-1a6 6 0 0112 0v1"/></svg>
+                </div>
+                <div class="avatar av2">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M6 20v-1a6 6 0 0112 0v1"/></svg>
+                </div>
+                <div class="avatar av3">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M6 20v-1a6 6 0 0112 0v1"/></svg>
+                </div>
+                <div class="avatar av4">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M6 20v-1a6 6 0 0112 0v1"/></svg>
+                </div>
+                <div class="avatar av-count">+843</div>
+              </div>
+              <p>Mais de <strong>847 alunos</strong> já passaram pelo programa</p>
             </div>
           </div>
 
-          <div class="hero-visual" data-animate="fade-up" data-delay="100">
-            <div class="hero-orbit"></div>
+          <div class="hero-visual" data-animate="fade-up" data-delay="120">
+            <div class="hero-glow-bg"></div>
 
             <div class="hero-card">
-              <div class="hero-screen">
-                <div class="hero-label">Painel FitTech</div>
-                <div class="metrics-row">
-                  <div class="metric">
-                    <span class="metric-label">Volume semanal</span>
-                    <span class="metric-value">+18%</span>
-                  </div>
-                  <div class="metric">
-                    <span class="metric-label">Consistência</span>
-                    <span class="metric-value">92%</span>
-                  </div>
-                </div>
+              <div class="hero-card-header">
+                <span class="hero-card-title">Painel do Aluno</span>
+                <span class="hero-card-badge">Semana 7 de 12</span>
+              </div>
 
-                <div class="chart-area">
-                  <div class="chart-line">
-                    <span style="width: 70%"></span>
-                  </div>
-                  <div class="chart-line">
-                    <span style="width: 55%"></span>
-                  </div>
-                  <div class="chart-line">
-                    <span style="width: 85%"></span>
-                  </div>
+              <div class="hero-prog-wrap">
+                <div class="hero-prog-bar">
+                  <div class="hero-prog-fill" style="width: 58%"></div>
                 </div>
+                <span class="hero-prog-label">58% do ciclo concluído</span>
+              </div>
 
-                <div class="hero-tags">
-                  <span>Força</span><span>Cardio</span><span>Recovery</span>
+              <div class="hero-metrics">
+                <div class="hm-item">
+                  <span class="hm-label">Volume semanal</span>
+                  <span class="hm-value up">↑ 23%</span>
+                </div>
+                <div class="hm-item">
+                  <span class="hm-label">Consistência</span>
+                  <span class="hm-value great">94%</span>
+                </div>
+                <div class="hm-item">
+                  <span class="hm-label">RPE médio</span>
+                  <span class="hm-value ok">7.4</span>
                 </div>
               </div>
 
-              <div class="hero-details">
-                <span class="pill">Treino periodizado</span>
-                <span class="pill pill-outline">App & dashboard</span>
-                <span class="pill pill-outline">Análise de progresso</span>
+              <div class="hero-chart">
+                <div class="chart-bar" style="height: 40%"><span>S1</span></div>
+                <div class="chart-bar" style="height: 52%"><span>S2</span></div>
+                <div class="chart-bar" style="height: 48%"><span>S3</span></div>
+                <div class="chart-bar" style="height: 68%"><span>S4</span></div>
+                <div class="chart-bar" style="height: 75%"><span>S5</span></div>
+                <div class="chart-bar" style="height: 72%"><span>S6</span></div>
+                <div class="chart-bar active" style="height: 88%"><span>S7</span></div>
+              </div>
+
+              <div class="hero-tags-row">
+                <span class="htag">Força</span>
+                <span class="htag">Condicionamento</span>
+                <span class="htag">Recovery</span>
               </div>
             </div>
 
-            <div class="hero-glow"></div>
+            <div class="floating-card fc-top">
+              <span class="fc-check">✓</span>
+              <div class="fc-info">
+                <strong>PR batido</strong>
+                <small>Agachamento, 110kg</small>
+              </div>
+            </div>
+
+            <div class="floating-card fc-bottom">
+              <span class="fc-arrow">↗</span>
+              <div class="fc-info">
+                <strong>Consistência</strong>
+                <small>12 treinos seguidos</small>
+              </div>
+            </div>
           </div>
         </div>
 
         <div class="hero-strip">
           <div class="container hero-strip-inner">
-            <span>Metodologia inspirada em alta performance</span>
-            <span>Planilhas + app + acompanhamento</span>
-            <span>Indicadores claros para medir evolução</span>
+            <span>Periodização baseada em ciência do exercício</span>
+            <span class="strip-sep"></span>
+            <span>Plano, planilha, dashboard e suporte</span>
+            <span class="strip-sep"></span>
+            <span>Resultados mensuráveis a cada ciclo</span>
+            <span class="strip-sep"></span>
+            <span>Sem academia específica obrigatória</span>
           </div>
         </div>
       </section>
 
-      <!-- SOBRE -->
+      <!-- ===================== SOBRE ===================== -->
       <section id="sobre" class="section">
         <div class="container">
           <div class="section-header" data-animate="fade-up">
             <p class="section-tag">Sobre o programa</p>
-            <h2>Treino sério, com base em dados e rotina real.</h2>
+            <h2>Treinar muito e treinar bem são coisas bem diferentes.</h2>
             <p class="section-subtitle">
-              Nada de fórmulas mágicas ou “treino de celebridade”. O FitTech Lab
-              foi desenhado para quem quer evoluir com consistência: cargas,
-              volume, descanso e ajustes são pensados ao longo de ciclos de
-              treino.
+              A maioria das pessoas que chega ao FitTech Lab não tem problema com dedicação. O problema é estrutura. Cargas jogadas no achismo, volume sem progressão, nenhum dado pra saber se está evoluindo ou só se cansando. O programa resolve exatamente isso.
             </p>
           </div>
 
-          <div class="grid-3 about-grid">
-            <article class="card" data-animate="fade-up">
-              <h3>Metodologia estruturada</h3>
+          <div class="about-grid">
+            <article class="about-card" data-animate="fade-up">
+              <div class="about-icon-wrap">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                </svg>
+              </div>
+              <h3>Periodização de verdade</h3>
               <p>
-                Treinos divididos em blocos com foco em força, condicionamento e
-                recuperação, sempre respeitando o nível atual.
+                O programa é dividido em quatro blocos com objetivos distintos: base, acumulação de volume, intensificação e deload. Cada fase prepara o terreno pra próxima, em vez de jogar treino aleatório semana a semana.
               </p>
             </article>
 
-            <article class="card" data-animate="fade-up" data-delay="80">
-              <h3>Dados que importam</h3>
+            <article class="about-card" data-animate="fade-up" data-delay="90">
+              <div class="about-icon-wrap">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                </svg>
+              </div>
+              <h3>Métricas que fazem sentido</h3>
               <p>
-                Acompanhamento de métricas simples, porém poderosas: volume,
-                intensidade, frequência e sensação de esforço.
+                Sem encher a cabeça de número inútil. Você acompanha volume semanal por grupo muscular, RPE por sessão, frequência de treino e consistência ao longo do ciclo. Quatro indicadores que dizem muito mais do que peso na balança.
               </p>
             </article>
 
-            <article class="card" data-animate="fade-up" data-delay="140">
-              <h3>Suporte humano + tecnologia</h3>
+            <article class="about-card" data-animate="fade-up" data-delay="180">
+              <div class="about-icon-wrap">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              </div>
+              <h3>Comunidade sem enrolação</h3>
               <p>
-                Você recebe a estrutura de treinos e o guia para utilizar app e
-                planilhas, com espaço para tirar dúvidas estratégicas.
+                Nada de grupo de WhatsApp que só manda foto de smoothie. No Fit Pro, os encontros ao vivo são pra resolver dúvidas reais sobre o plano, interpretar os dados do seu dashboard e ajustar o que precisar.
               </p>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- COMO FUNCIONA -->
+      <!-- ===================== STATS ===================== -->
+      <section class="stats-section">
+        <div class="container stats-grid">
+          <div class="stat-item" data-animate="fade-up">
+            <div class="stat-number-wrap">
+              <span class="stat-number" data-count="847">0</span>
+            </div>
+            <span class="stat-label">alunos no programa</span>
+          </div>
+          <div class="stat-item" data-animate="fade-up" data-delay="80">
+            <div class="stat-number-wrap">
+              <span class="stat-number" data-count="94">0</span><span class="stat-suffix">%</span>
+            </div>
+            <span class="stat-label">completam o primeiro ciclo</span>
+          </div>
+          <div class="stat-item" data-animate="fade-up" data-delay="160">
+            <div class="stat-number-wrap">
+              <span class="stat-number" data-count="12">0</span>
+            </div>
+            <span class="stat-label">semanas de ciclo base</span>
+          </div>
+          <div class="stat-item" data-animate="fade-up" data-delay="240">
+            <div class="stat-number-wrap">
+              <span class="stat-number" data-count="8">0</span><span class="stat-suffix"> em 10</span>
+            </div>
+            <span class="stat-label">batem PR nas primeiras 8 semanas</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== COMO FUNCIONA ===================== -->
       <section id="como-funciona" class="section section-alt">
         <div class="container">
           <div class="section-header" data-animate="fade-up">
             <p class="section-tag">Como funciona</p>
-            <h2>Do cadastro ao acompanhamento, em passos simples.</h2>
+            <h2>Do diagnóstico ao PR, em quatro etapas.</h2>
+            <p class="section-subtitle">
+              O processo não começa no dia 1 de treino. Começa antes, no entendimento do seu ponto de partida. Cada etapa é pensada pra que você nunca fique perdido sobre o que fazer ou o que está acontecendo com seu rendimento.
+            </p>
           </div>
 
           <div class="steps-grid">
             <article class="step-card" data-animate="fade-up">
-              <span class="step-number">1</span>
-              <h3>Diagnóstico inicial</h3>
+              <div class="step-num">01</div>
+              <h3>Anamnese e ponto de partida</h3>
               <p>
-                Você responde um questionário rápido sobre rotina, histórico de
-                treino e objetivos para calibrar o ponto de partida.
+                Antes de receber qualquer treino, você responde um formulário de anamnese (leva uns 15 minutos). Histórico de treino, lesões, frequência disponível, equipamentos e objetivo principal. É com base nisso que o ciclo é calibrado.
               </p>
             </article>
 
-            <article class="step-card" data-animate="fade-up" data-delay="60">
-              <span class="step-number">2</span>
-              <h3>Plano de treinos por blocos</h3>
+            <article class="step-card" data-animate="fade-up" data-delay="80">
+              <div class="step-num">02</div>
+              <h3>Ciclo periodizado de 12 semanas</h3>
               <p>
-                Recebe um plano dividido em semanas com foco em força,
-                condicionamento e recuperação, pronto para aplicar.
+                Você recebe o plano completo dividido em quatro blocos. Cada bloco tem foco diferente: base, volume, intensificação e deload. Os exercícios, séries, repetições e cargas de referência já vêm detalhados no documento.
               </p>
             </article>
 
-            <article class="step-card" data-animate="fade-up" data-delay="120">
-              <span class="step-number">3</span>
-              <h3>Registro em app & dashboard</h3>
+            <article class="step-card" data-animate="fade-up" data-delay="160">
+              <div class="step-num">03</div>
+              <h3>Registro semanal de carga e RPE</h3>
               <p>
-                Você acompanha o progresso em um painel simples, registrando
-                treinos, cargas e sensação de esforço.
+                Após cada treino, você registra na planilha a carga usada e o RPE da sessão (de 1 a 10, como se sentiu). Leva dois minutos. Com isso, o dashboard vai montando um histórico real da sua evolução ao longo das 12 semanas.
               </p>
             </article>
 
-            <article class="step-card" data-animate="fade-up" data-delay="180">
-              <span class="step-number">4</span>
-              <h3>Ajustes ao longo do ciclo</h3>
+            <article class="step-card" data-animate="fade-up" data-delay="240">
+              <div class="step-num">04</div>
+              <h3>Check-in ao final de cada bloco</h3>
               <p>
-                Ao final de cada bloco, você recebe diretrizes para ajustar o
-                plano conforme evolução, tempo e recuperação.
+                Ao terminar cada bloco (a cada 3 ou 4 semanas), você recebe orientações claras sobre como ajustar o ciclo seguinte com base nos seus registros. Volume, intensidade, frequência, tudo revisto com critério.
               </p>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- PARA QUEM É -->
-      <section id="para-quem" class="section">
+      <!-- ===================== BLOCOS DO PROGRAMA ===================== -->
+      <section id="programa" class="section">
         <div class="container">
           <div class="section-header" data-animate="fade-up">
-            <p class="section-tag">Para quem é</p>
-            <h2>Veja se o FitTech Lab faz sentido para você.</h2>
+            <p class="section-tag">Estrutura do programa</p>
+            <h2>O que você vai treinar, semana por semana.</h2>
+            <p class="section-subtitle">
+              O ciclo de 12 semanas é dividido em quatro blocos com objetivos bem definidos. Não é só "aumentar a carga toda semana", é organizar o esforço de forma que um bloco prepare você pro próximo.
+            </p>
           </div>
 
-          <div class="grid-2 audience-grid">
-            <article class="card audience-card" data-animate="fade-up">
-              <h3>É para você se...</h3>
+          <div class="tabs-wrapper" data-animate="fade-up">
+            <div class="tabs-nav" role="tablist">
+              <button class="tab-btn active" data-tab="bloco1" role="tab">Bloco 1: Base</button>
+              <button class="tab-btn" data-tab="bloco2" role="tab">Bloco 2: Volume</button>
+              <button class="tab-btn" data-tab="bloco3" role="tab">Bloco 3: Intensidade</button>
+              <button class="tab-btn" data-tab="bloco4" role="tab">Bloco 4: Deload</button>
+            </div>
+
+            <div class="tab-content active" id="bloco1">
+              <div class="tab-body">
+                <div class="tab-info">
+                  <span class="tab-weeks">Semanas 1 a 3</span>
+                  <h3>Construir a base antes de empurrar o limite</h3>
+                  <p>Não tem como pular essa fase, por mais experiente que você seja. O Bloco 1 é sobre calibrar cargas, revisar padrões de movimento e criar o ritmo que vai sustentar o resto do ciclo. Quem tenta pular vai sentir lá no Bloco 3.</p>
+                  <ul class="tab-list">
+                    <li>Intensidade entre 60% e 70% do 1RM estimado</li>
+                    <li>Foco nos movimentos base: agachamento, terra, empurão e puxada</li>
+                    <li>RPE alvo entre 6 e 7, você sai cansado, não destruído</li>
+                    <li>3 a 4 sessões semanais, com pelo menos um dia de descanso entre elas</li>
+                  </ul>
+                </div>
+                <div class="tab-visual">
+                  <div class="tab-card">
+                    <div class="tc-header">Semana 2: Exemplo de distribuição</div>
+                    <div class="tc-schedule">
+                      <div class="ts-item">
+                        <span class="ts-day">Seg</span>
+                        <span class="ts-name">Lower A, foco: squat</span>
+                      </div>
+                      <div class="ts-item">
+                        <span class="ts-day">Ter</span>
+                        <span class="ts-name">Upper A, foco: press</span>
+                      </div>
+                      <div class="ts-item rest">
+                        <span class="ts-day">Qua</span>
+                        <span class="ts-name">Descanso ativo</span>
+                      </div>
+                      <div class="ts-item">
+                        <span class="ts-day">Qui</span>
+                        <span class="ts-name">Lower B, foco: terra</span>
+                      </div>
+                      <div class="ts-item">
+                        <span class="ts-day">Sex</span>
+                        <span class="ts-name">Upper B, foco: pull</span>
+                      </div>
+                    </div>
+                    <div class="tc-rpe-row">
+                      <span class="tc-rpe-label">RPE alvo da semana</span>
+                      <div class="tc-rpe-bar"><div style="width: 65%"></div></div>
+                      <span class="tc-rpe-val">6.5</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-content" id="bloco2">
+              <div class="tab-body">
+                <div class="tab-info">
+                  <span class="tab-weeks">Semanas 4 a 7</span>
+                  <h3>Acumular volume sem virar entulho de academia</h3>
+                  <p>Aqui é onde a maioria dos programas erra feio. Volume alto sem estrutura vira lesão ou burnout. No Bloco 2, o aumento de séries é gradual e planejado, com a carga subindo junto ao condicionamento.</p>
+                  <ul class="tab-list">
+                    <li>Aumento progressivo de séries por grupo muscular por semana</li>
+                    <li>Intensidade entre 70% e 80% do 1RM</li>
+                    <li>RPE alvo entre 7 e 8, vai doer de forma produtiva</li>
+                    <li>Introdução de variações para atacar pontos fracos identificados no Bloco 1</li>
+                  </ul>
+                </div>
+                <div class="tab-visual">
+                  <div class="tab-card">
+                    <div class="tc-header">Progressão de volume, semana a semana</div>
+                    <div class="tc-volume-bars">
+                      <div class="tvb-item">
+                        <div class="tvb-bar" style="height: 55%"></div>
+                        <span>S4</span>
+                      </div>
+                      <div class="tvb-item">
+                        <div class="tvb-bar" style="height: 68%"></div>
+                        <span>S5</span>
+                      </div>
+                      <div class="tvb-item">
+                        <div class="tvb-bar" style="height: 80%"></div>
+                        <span>S6</span>
+                      </div>
+                      <div class="tvb-item">
+                        <div class="tvb-bar highlight" style="height: 94%"></div>
+                        <span>S7</span>
+                      </div>
+                    </div>
+                    <p class="tc-note">Séries totais por grupo muscular por semana</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-content" id="bloco3">
+              <div class="tab-body">
+                <div class="tab-info">
+                  <span class="tab-weeks">Semanas 8 a 10</span>
+                  <h3>Intensidade alta, volume calculado, PR no radar</h3>
+                  <p>Com a base construída nos blocos anteriores, agora dá pra empurrar de verdade. O volume cai um pouco, a intensidade sobe. É nessa fase que a maioria bate PR nos levantamentos principais.</p>
+                  <ul class="tab-list">
+                    <li>Intensidade entre 82% e 92% do 1RM nos movimentos principais</li>
+                    <li>Volume reduzido para garantir recuperação entre sessões pesadas</li>
+                    <li>RPE 8 a 9, treinos mais curtos e muito mais pesados</li>
+                    <li>Tentativas de PR planejadas para a semana 10</li>
+                  </ul>
+                </div>
+                <div class="tab-visual">
+                  <div class="tab-card">
+                    <div class="tc-header">Intensidade vs volume no Bloco 3</div>
+                    <div class="tc-compare">
+                      <div class="tcc-row">
+                        <span>Intensidade</span>
+                        <div class="tcc-bar-bg">
+                          <div class="tcc-bar-fill high" style="width: 88%"></div>
+                        </div>
+                        <span>88%</span>
+                      </div>
+                      <div class="tcc-row">
+                        <span>Volume</span>
+                        <div class="tcc-bar-bg">
+                          <div class="tcc-bar-fill mid" style="width: 60%"></div>
+                        </div>
+                        <span>60%</span>
+                      </div>
+                    </div>
+                    <p class="tc-note">Comparado ao pico do Bloco 2</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="tab-content" id="bloco4">
+              <div class="tab-body">
+                <div class="tab-info">
+                  <span class="tab-weeks">Semanas 11 e 12</span>
+                  <h3>Deload não é moleza, é parte do plano</h3>
+                  <p>Muita gente ignora o deload achando que é perda de tempo. É exatamente o oposto: é quando o corpo consolida as adaptações e você sai mais forte pro próximo ciclo. Cortar o deload é como não deixar o bolo esfriar antes de desenformar.</p>
+                  <ul class="tab-list">
+                    <li>Redução de 40% a 50% no volume total</li>
+                    <li>Intensidade mantida ou levemente reduzida</li>
+                    <li>Foco em recuperação ativa: mobilidade, caminhada, sono</li>
+                    <li>Avaliação do ciclo: o que evoluiu, o que ficou pra trás, o que ajustar</li>
+                  </ul>
+                </div>
+                <div class="tab-visual">
+                  <div class="tab-card">
+                    <div class="tc-header">Recuperação consolidada</div>
+                    <div class="tc-deload-grid">
+                      <div class="td-item">
+                        <span class="td-label">Volume</span>
+                        <span class="td-value down">-45%</span>
+                      </div>
+                      <div class="td-item">
+                        <span class="td-label">Intensidade</span>
+                        <span class="td-value neutral">Mantida</span>
+                      </div>
+                      <div class="td-item">
+                        <span class="td-label">Recuperação</span>
+                        <span class="td-value up">Máxima</span>
+                      </div>
+                    </div>
+                    <p class="tc-note">Fundação pronta pro próximo ciclo</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== PARA QUEM É ===================== -->
+      <section id="para-quem" class="section section-alt">
+        <div class="container">
+          <div class="section-header" data-animate="fade-up">
+            <p class="section-tag">Pra quem é isso</p>
+            <h2>Seja honesto consigo mesmo antes de entrar.</h2>
+            <p class="section-subtitle">
+              O FitTech Lab não é pra todo mundo, e isso é bom. Um programa que serve pra qualquer pessoa geralmente não serve pra ninguém de verdade.
+            </p>
+          </div>
+
+          <div class="audience-grid">
+            <article class="audience-card positive" data-animate="fade-up">
+              <div class="audience-head">
+                <div class="aud-icon green">✓</div>
+                <h3>É pra você se...</h3>
+              </div>
               <ul>
-                <li>Quer treinar com propósito, não só “queimar calorias”.</li>
-                <li>Tem rotina corrida, mas quer consistência.</li>
-                <li>Gosta de acompanhar evolução por números.</li>
-                <li>
-                  Curte usar tecnologia como aliada (apps, planilhas, gráficos).
-                </li>
+                <li>Treina há pelo menos 6 meses e sente que parou de evoluir</li>
+                <li>Quer entender o que medir além de "peso na balança" e "quanto levantei hoje"</li>
+                <li>Tem academia disponível ou espaço com pesos livres básicos</li>
+                <li>Consegue treinar 3 ou mais vezes por semana com consistência razoável</li>
+                <li>Topa registrar o treino (2 minutinhos por sessão, juro que é isso)</li>
+                <li>Já leu pelo menos um artigo sobre treinamento e achou interessante</li>
               </ul>
             </article>
 
-            <article
-              class="card audience-card alt"
-              data-animate="fade-up"
-              data-delay="80"
-            >
-              <h3>Não é para você se...</h3>
+            <article class="audience-card negative" data-animate="fade-up" data-delay="80">
+              <div class="audience-head">
+                <div class="aud-icon red">✗</div>
+                <h3>Não é pra você se...</h3>
+              </div>
               <ul>
-                <li>Busca atalho milagroso ou resultado em 7 dias.</li>
-                <li>Não quer registrar nada ou seguir estrutura mínima.</li>
-                <li>Prefere treinos totalmente aleatórios todo dia.</li>
+                <li>Está buscando um plano que promete "10kg em 30 dias"</li>
+                <li>Não quer seguir nenhuma estrutura ou registrar absolutamente nada</li>
+                <li>Espera resultado sem esforço ou consistência mínima</li>
+                <li>Já tem personal que acompanha treino a treino presencialmente</li>
+                <li>Está começando agora na academia e ainda não domina os movimentos base</li>
               </ul>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- O QUE VOCÊ RECEBE -->
-      <section class="section section-alt">
-        <div class="container">
-          <div class="section-header" data-animate="fade-up">
-            <p class="section-tag">O que você recebe</p>
-            <h2>Programa completo, da teoria ao treino aplicado.</h2>
-          </div>
-
-          <div class="grid-3 bonus-grid">
-            <article class="card bonus-card" data-animate="fade-up">
-              <h3>Plano de treinos por 12 semanas</h3>
-              <p>
-                Estrutura organizada em blocos com foco em força,
-                condicionamento e recuperação, com progressão clara.
-              </p>
-            </article>
-
-            <article
-              class="card bonus-card"
-              data-animate="fade-up"
-              data-delay="80"
-            >
-              <h3>Guia FitTech de métricas</h3>
-              <p>
-                Um mini-guia para você entender o que vale a pena medir e como
-                interpretar sua evolução.
-              </p>
-            </article>
-
-            <article
-              class="card bonus-card"
-              data-animate="fade-up"
-              data-delay="140"
-            >
-              <h3>Templates de app & planilha</h3>
-              <p>
-                Modelos prontos para registrar seus treinos, cargas e sensação
-                de esforço, com dashboards simples.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- DEPOIMENTOS -->
+      <!-- ===================== O QUE VOCÊ RECEBE ===================== -->
       <section class="section">
         <div class="container">
           <div class="section-header" data-animate="fade-up">
-            <p class="section-tag">Depoimentos</p>
-            <h2>Quem testou o método, aprovou.</h2>
+            <p class="section-tag">O que você recebe</p>
+            <h2>Tudo que você precisa pra executar sem se perder.</h2>
+            <p class="section-subtitle">
+              Não é uma pasta com PDF e boa sorte. Os materiais do programa foram pensados pra funcionar juntos, do plano ao registro passando pelo acompanhamento de evolução.
+            </p>
           </div>
 
-          <div class="grid-3 testimonial-grid">
-            <article class="card testimonial-card" data-animate="fade-up">
-              <p class="testimonial-text">
-                “Eu sempre treinava forte, mas sem direção. Com o FitTech Lab,
-                passei a entender volume, recuperação e consistência. Parece
-                óbvio, mas fez toda diferença.”
-              </p>
-              <p class="testimonial-author">Lucas Martins</p>
-              <p class="testimonial-role">Amador focado em força</p>
+          <div class="deliverables-grid">
+            <article class="dlv-card" data-animate="fade-up">
+              <span class="dlv-num">01</span>
+              <h3>Plano periodizado de 12 semanas</h3>
+              <p>Arquivo completo com os 4 blocos, exercícios, séries, repetições e cargas de referência para cada sessão. Disponível em PDF e Google Docs para facilitar anotações.</p>
             </article>
 
-            <article
-              class="card testimonial-card"
-              data-animate="fade-up"
-              data-delay="80"
-            >
-              <p class="testimonial-text">
-                “Curti muito o painel simples para acompanhar os treinos.
-                Finalmente sinto que estou evoluindo e não só repetindo as
-                mesmas séries.”
-              </p>
-              <p class="testimonial-author">Carla Ribeiro</p>
-              <p class="testimonial-role">Cross training / funcional</p>
+            <article class="dlv-card" data-animate="fade-up" data-delay="60">
+              <span class="dlv-num">02</span>
+              <h3>Guia de Métricas FitTech</h3>
+              <p>Explica o que é RPE, como calcular volume semanal, o que é densidade de treino e como interpretar cada número do seu dashboard. Direto ao ponto, sem enrolação acadêmica.</p>
             </article>
 
-            <article
-              class="card testimonial-card"
-              data-animate="fade-up"
-              data-delay="140"
-            >
-              <p class="testimonial-text">
-                “Segui o plano de 12 semanas e bati PR em vários exercícios. Ter
-                uma estrutura clara tira um peso da cabeça.”
-              </p>
-              <p class="testimonial-author">Jonathan Souza</p>
-              <p class="testimonial-role">Powerlifting recreativo</p>
+            <article class="dlv-card" data-animate="fade-up" data-delay="120">
+              <span class="dlv-num">03</span>
+              <h3>Planilha de registro de treino</h3>
+              <p>Template no Google Sheets pronto pra uso. Você lança a carga e o RPE de cada exercício, e a planilha já calcula o volume semanal e mostra a tendência ao longo do ciclo.</p>
+            </article>
+
+            <article class="dlv-card" data-animate="fade-up" data-delay="180">
+              <span class="dlv-num">04</span>
+              <h3>Dashboard de progresso</h3>
+              <p>Painel visual que consolida os registros semanais em gráficos simples. Você vê consistência, volume por grupo muscular e RPE médio ao longo das 12 semanas de uma vez só.</p>
+            </article>
+
+            <article class="dlv-card" data-animate="fade-up" data-delay="240">
+              <span class="dlv-num">05</span>
+              <h3>Biblioteca de variações</h3>
+              <p>Não tem barra? Não tem problema. A biblioteca traz variações dos exercícios principais para diferentes equipamentos e níveis, sem descaracterizar o objetivo de cada bloco.</p>
+            </article>
+
+            <article class="dlv-card" data-animate="fade-up" data-delay="300">
+              <span class="dlv-num">06</span>
+              <h3>Protocolo de deload e transição</h3>
+              <p>Guia para conduzir o Bloco 4 e fazer a transição para o próximo ciclo. Inclui checklist de avaliação: o que evoluiu, o que ajustar, como recalibrar pra começar tudo de novo mais forte.</p>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- PLANOS -->
-      <section id="planos" class="section pricing-section section-alt">
+      <!-- ===================== INSTRUTOR ===================== -->
+      <section class="section section-alt instructor-section">
+        <div class="container instructor-grid">
+          <div class="instructor-visual" data-animate="fade-up">
+            <img src="rafael_torres.jpg" alt="Rafael Torres" class="instructor-photo" />
+            <div class="instructor-creds">
+              <span>CREF 123456-G/SP</span>
+              <span>Mestre em Ciências do Esporte pela USP</span>
+              <span>10+ anos formando atletas amadores</span>
+            </div>
+          </div>
+
+          <div class="instructor-text" data-animate="fade-up" data-delay="80">
+            <p class="section-tag">Quem criou o programa</p>
+            <h2>Rafael Torres</h2>
+            <p class="instructor-role">Fisiologista do exercício e coach de performance</p>
+            <p>
+              Rafael passou mais de uma década trabalhando com atletas amadores de diversas modalidades antes de criar o FitTech Lab. A virada veio quando percebeu que o problema de 80% dos alunos que chegavam até ele não era falta de esforço, era falta de estrutura.
+            </p>
+            <p>
+              "Todo mundo que chegava treinava muito. O problema era que treinavam sem direção. Carga no achismo, sem registro, sem saber se estavam evoluindo ou só se destruindo. Criei o FitTech Lab pra resolver isso de forma prática, sem precisar de personal coach o tempo inteiro."
+            </p>
+            <div class="instructor-stats">
+              <div class="inst-stat">
+                <strong>847+</strong>
+                <span>alunos formados</span>
+              </div>
+              <div class="inst-stat">
+                <strong>4</strong>
+                <span>turmas por ano</span>
+              </div>
+              <div class="inst-stat">
+                <strong>2021</strong>
+                <span>primeiro ciclo lançado</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== DEPOIMENTOS ===================== -->
+      <section id="depoimentos" class="section">
+        <div class="container">
+          <div class="section-header" data-animate="fade-up">
+            <p class="section-tag">Depoimentos</p>
+            <h2>Quem já passou pelo programa conta como foi.</h2>
+            <p class="section-subtitle">Nada de foto com suplemento. Só relatos reais de alunos que aplicaram o método nas últimas turmas.</p>
+          </div>
+
+          <div class="testimonial-wrapper" data-animate="fade-up">
+            <div class="testimonial-track" id="testimonialTrack">
+
+              <div class="testimonial-slide">
+                <article class="t-card">
+                  <p class="t-quote">"Eu treinava seis dias por semana mas estava há quase um ano no mesmo patamar de força. Depois do FitTech Lab entendi que o problema era volume sem controle e sem deload. Em 12 semanas bati PR no agachamento e no terra pela primeira vez em mais de um ano."</p>
+                  <div class="t-author">
+                    <div class="t-avatar">
+                      <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M6 20v-1a6 6 0 0112 0v1"/></svg>
+                    </div>
+                    <div class="t-info">
+                      <strong>Lucas Martins</strong>
+                      <span>Analista de Sistemas, 34 anos, foco em força</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="testimonial-slide">
+                <article class="t-card">
+                  <p class="t-quote">"O que me convenceu foi a planilha. Parecia bobo no começo registrar RPE e carga toda vez. Mas na semana 6 olhei pra curva do meu volume e entendi o que tinha mudado. Senti que finalmente estava treinando com propósito, não só suando."</p>
+                  <div class="t-author">
+                    <div class="t-avatar">
+                      <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M6 20v-1a6 6 0 0112 0v1"/></svg>
+                    </div>
+                    <div class="t-info">
+                      <strong>Carla Ribeiro</strong>
+                      <span>Nutricionista, 28 anos, cross training e funcional</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="testimonial-slide">
+                <article class="t-card">
+                  <p class="t-quote">"Faço powerlifting recreativo há três anos. Comprei o programa com certa desconfiança, achei que seria básico demais. Me surpreendi com a qualidade da periodização. O Bloco 3 foi o mais pesado que já treinei com estrutura, e os PRs vieram na semana 10 como previsto."</p>
+                  <div class="t-author">
+                    <div class="t-avatar">
+                      <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M6 20v-1a6 6 0 0112 0v1"/></svg>
+                    </div>
+                    <div class="t-info">
+                      <strong>Jonathan Souza</strong>
+                      <span>Engenheiro Civil, 41 anos, powerlifting recreativo</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="testimonial-slide">
+                <article class="t-card">
+                  <p class="t-quote">"Sou médica residente, meu tempo é curto e irregular. O programa se adaptou bem nisso: quando não conseguia os 4 treinos da semana, tinha protocolo claro pra 3 sessões sem comprometer o ciclo. Terminei as 12 semanas sentindo que evoluí mais do que nos 8 meses anteriores."</p>
+                  <div class="t-author">
+                    <div class="t-avatar">
+                      <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M6 20v-1a6 6 0 0112 0v1"/></svg>
+                    </div>
+                    <div class="t-info">
+                      <strong>Fernanda Costa</strong>
+                      <span>Médica Residente, 31 anos, treino com rotina irregular</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="testimonial-slide">
+                <article class="t-card">
+                  <p class="t-quote">"Entrei querendo emagrecer e ficar mais definido. Saí muito mais do que isso: aprendi a treinar de verdade. Perdi gordura sim, mas o mais importante foi entender volume, intensidade e recuperação. Hoje treino com muito mais cabeça do que quando malhandava 6x por semana sem critério."</p>
+                  <div class="t-author">
+                    <div class="t-avatar">
+                      <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M6 20v-1a6 6 0 0112 0v1"/></svg>
+                    </div>
+                    <div class="t-info">
+                      <strong>Thiago Alves</strong>
+                      <span>Estudante de Direito, 26 anos, força e recomposição</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+            </div>
+
+            <div class="carousel-controls">
+              <button class="car-btn" id="prevBtn" aria-label="Anterior">&#8592;</button>
+              <div class="car-dots" id="carDots"></div>
+              <button class="car-btn" id="nextBtn" aria-label="Próximo">&#8594;</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== PLANOS ===================== -->
+      <section id="planos" class="section section-alt">
         <div class="container">
           <div class="section-header" data-animate="fade-up">
             <p class="section-tag">Planos</p>
-            <h2>Escolha como quer entrar no FitTech Lab.</h2>
+            <h2>Escolha o nível de suporte que faz sentido pra você.</h2>
             <p class="section-subtitle">
-              Acesso por 6 meses ao conteúdo, atualizações e materiais de apoio.
-              Pagamento seguro e 7 dias de garantia.
+              Os três planos dão acesso ao mesmo ciclo de 12 semanas e à mesma metodologia. A diferença está no suporte e nos recursos adicionais de acompanhamento.
             </p>
           </div>
 
-          <div class="grid-2 pricing-grid">
-            <article class="card pricing-card" data-animate="fade-up">
-              <h3>Fit Solo</h3>
-              <p class="pricing-highlight">
-                Para quem quer aplicar o método por conta própria.
-              </p>
-              <div class="price">
-                <span class="price-main">R$ 247</span>
-                <span class="price-note">ou 6x de R$ 45,90</span>
+          <div class="pricing-grid">
+            <article class="pricing-card" data-animate="fade-up">
+              <div class="pricing-top-label">Pra começar</div>
+              <h3>Fit Essencial</h3>
+              <p class="pricing-desc">Para quem quer o programa e se vira bem por conta própria.</p>
+              <div class="price-block">
+                <span class="price-value">R$ 197</span>
+                <span class="price-installment">ou 6x de R$ 36,90</span>
               </div>
-              <ul class="pricing-list">
-                <li>Plano de 12 semanas</li>
-                <li>Guia de métricas FitTech</li>
-                <li>Templates de app e planilha</li>
+              <ul class="pricing-feat-list">
+                <li class="yes">Plano periodizado de 12 semanas</li>
+                <li class="yes">Guia de Métricas FitTech</li>
+                <li class="yes">Biblioteca de variações de exercícios</li>
+                <li class="no">Planilha de registro de treino</li>
+                <li class="no">Dashboard de progresso</li>
+                <li class="no">Encontros em grupo ao vivo</li>
               </ul>
-              <a href="#contato" class="btn btn-primary full-width">
-                Entrar no Fit Solo
-              </a>
-              <span class="pricing-garantie">7 dias de garantia</span>
+              <a href="#contato" class="btn btn-outline full-width">Entrar no Essencial</a>
+              <p class="pricing-guarantee-note">7 dias de garantia total</p>
             </article>
 
-            <article
-              class="card pricing-card destaque"
-              data-animate="fade-up"
-              data-delay="80"
-            >
-              <h3>Fit Pro</h3>
-              <p class="pricing-highlight">
-                Para quem quer suporte mais próximo e ajustes guiados.
-              </p>
-              <div class="price">
-                <span class="price-main">R$ 397</span>
-                <span class="price-note">ou 10x de R$ 44,70</span>
+            <article class="pricing-card featured" data-animate="fade-up" data-delay="80">
+              <div class="pricing-top-label popular">Mais escolhido</div>
+              <h3>Fit Solo</h3>
+              <p class="pricing-desc">O programa completo com todas as ferramentas de acompanhamento.</p>
+              <div class="price-block">
+                <span class="price-value">R$ 297</span>
+                <span class="price-installment">ou 6x de R$ 54,90</span>
               </div>
-              <ul class="pricing-list">
-                <li>Tudo do plano Fit Solo</li>
-                <li>2 encontros em grupo para dúvidas</li>
-                <li>Feedback em 1 ciclo completo</li>
+              <ul class="pricing-feat-list">
+                <li class="yes">Plano periodizado de 12 semanas</li>
+                <li class="yes">Guia de Métricas FitTech</li>
+                <li class="yes">Biblioteca de variações de exercícios</li>
+                <li class="yes">Planilha de registro de treino</li>
+                <li class="yes">Dashboard de progresso</li>
+                <li class="no">Encontros em grupo ao vivo</li>
               </ul>
-              <a href="#contato" class="btn btn-outline full-width">
-                Entrar no Fit Pro
-              </a>
-              <span class="pricing-garantie">Vagas limitadas</span>
+              <a href="#contato" class="btn btn-primary full-width">Entrar no Fit Solo</a>
+              <p class="pricing-guarantee-note">7 dias de garantia total</p>
+            </article>
+
+            <article class="pricing-card" data-animate="fade-up" data-delay="160">
+              <div class="pricing-top-label">Com suporte</div>
+              <h3>Fit Pro</h3>
+              <p class="pricing-desc">Para quem quer acompanhamento direto e feedback ao longo do ciclo.</p>
+              <div class="price-block">
+                <span class="price-value">R$ 497</span>
+                <span class="price-installment">ou 10x de R$ 55,90</span>
+              </div>
+              <ul class="pricing-feat-list">
+                <li class="yes">Tudo do plano Fit Solo</li>
+                <li class="yes">2 encontros em grupo ao vivo</li>
+                <li class="yes">Feedback ao final de cada bloco</li>
+                <li class="yes">Canal direto pra dúvidas estratégicas</li>
+                <li class="yes">Prioridade na próxima turma</li>
+                <li class="yes">Revisão completa do ciclo nas semanas 11 e 12</li>
+              </ul>
+              <a href="#contato" class="btn btn-outline full-width">Entrar no Fit Pro</a>
+              <p class="pricing-guarantee-note">7 dias de garantia total</p>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- FAQ -->
-      <section id="faq" class="section">
+      <!-- ===================== GARANTIA ===================== -->
+      <section class="garantia-section">
+        <div class="container garantia-inner" data-animate="fade-up">
+          <div class="garantia-badge">7</div>
+          <div class="garantia-text">
+            <h3>7 dias de garantia incondicional</h3>
+            <p>
+              Se em até 7 dias depois da compra você sentir que o FitTech Lab não é o que esperava, basta mandar um e-mail pra <strong>contato@fittechlab.com</strong> com o assunto "Reembolso" e devolvemos 100% do valor. Sem pergunta, sem formulário, sem burocracia. Isso não é cláusula de contrato, é o mínimo pra você entrar sem medo.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== FAQ ===================== -->
+      <section id="faq" class="section section-alt">
         <div class="container">
           <div class="section-header" data-animate="fade-up">
-            <p class="section-tag">FAQ</p>
-            <h2>Perguntas frequentes.</h2>
+            <p class="section-tag">Dúvidas frequentes</p>
+            <h2>As perguntas que todo mundo faz antes de entrar.</h2>
           </div>
 
-          <div class="faq-list">
-            <button class="faq-item" data-faq>
-              <div class="faq-question">
-                <span>Preciso ter experiência em academia?</span>
-                <span class="faq-icon">+</span>
+          <div class="faq-grid">
+            <div class="faq-col">
+              <div class="faq-item" data-animate="fade-up">
+                <button class="faq-question" data-faq>
+                  <span>Preciso ter experiência em academia?</span>
+                  <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                  <p>Sim, um mínimo. O programa é pra quem já treina há pelo menos 6 meses e sabe o que são exercícios como agachamento, terra e supino. Não é pra iniciantes absolutos: o Bloco 1 calibra a base, mas assume que você já executa os movimentos com segurança.</p>
+                </div>
               </div>
-              <div class="faq-answer">
-                <p>
-                  Não. O programa foi pensado para quem já tem alguma noção de
-                  treino, mas os blocos iniciais ajudam a ajustar a base antes
-                  de intensificar.
-                </p>
-              </div>
-            </button>
 
-            <button class="faq-item" data-faq>
-              <div class="faq-question">
-                <span>Vou precisar de equipamentos específicos?</span>
-                <span class="faq-icon">+</span>
+              <div class="faq-item" data-animate="fade-up" data-delay="60">
+                <button class="faq-question" data-faq>
+                  <span>Funciona pra quem treina em casa?</span>
+                  <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                  <p>Depende do setup. Se você tem barra olímpica, halteres ajustáveis e um rack, dá pra seguir boa parte do plano. A biblioteca de variações ajuda a adaptar quando falta equipamento específico. Se o setup for muito básico, o plano perde eficácia nos blocos de intensidade.</p>
+                </div>
               </div>
-              <div class="faq-answer">
-                <p>
-                  Você pode seguir o plano em academias tradicionais ou espaços
-                  com pesos livres. Adaptamos o foco para equipamentos mais
-                  comuns.
-                </p>
-              </div>
-            </button>
 
-            <button class="faq-item" data-faq>
-              <div class="faq-question">
-                <span>O acesso é vitalício?</span>
-                <span class="faq-icon">+</span>
+              <div class="faq-item" data-animate="fade-up" data-delay="120">
+                <button class="faq-question" data-faq>
+                  <span>O plano muda conforme meu progresso?</span>
+                  <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                  <p>O ciclo base é o mesmo para todos, mas ao final de cada bloco você recebe orientações de ajuste baseadas nos seus registros de carga e RPE. Não é um plano personalizado sessão a sessão, mas tem mecanismo de adaptação embutido na estrutura.</p>
+                </div>
               </div>
-              <div class="faq-answer">
-                <p>
-                  Você terá acesso por 6 meses, tempo suficiente para aplicar
-                  mais de um ciclo completo de treinos.
-                </p>
-              </div>
-            </button>
 
-            <button class="faq-item" data-faq>
-              <div class="faq-question">
-                <span>Como funciona a garantia?</span>
-                <span class="faq-icon">+</span>
+              <div class="faq-item" data-animate="fade-up" data-delay="180">
+                <button class="faq-question" data-faq>
+                  <span>Quantas vezes por semana preciso treinar?</span>
+                  <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                  <p>O plano padrão é de 4 sessões semanais. Mas tem protocolo alternativo pra 3 sessões incluído no material. Menos de 3 vezes por semana compromete bastante os resultados, especialmente nos blocos de volume e intensidade.</p>
+                </div>
               </div>
-              <div class="faq-answer">
-                <p>
-                  Se em até 7 dias você sentir que o FitTech Lab não é para
-                  você, basta enviar um e-mail que devolvemos 100% do valor.
-                </p>
+            </div>
+
+            <div class="faq-col">
+              <div class="faq-item" data-animate="fade-up">
+                <button class="faq-question" data-faq>
+                  <span>O acesso é vitalício?</span>
+                  <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                  <p>Você tem acesso por 12 meses, tempo suficiente pra completar o ciclo de 12 semanas duas vezes com folga. Se quiser continuar além disso, há condições especiais pra alunos que já passaram pelo programa.</p>
+                </div>
               </div>
-            </button>
+
+              <div class="faq-item" data-animate="fade-up" data-delay="60">
+                <button class="faq-question" data-faq>
+                  <span>Como funciona a garantia de 7 dias?</span>
+                  <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                  <p>7 dias corridos a partir da compra. Manda e-mail pra contato@fittechlab.com com o assunto "Reembolso" e o estorno é feito em até 5 dias úteis no cartão ou 2 dias úteis via PIX. Sem formulário longo, sem precisar explicar nada.</p>
+                </div>
+              </div>
+
+              <div class="faq-item" data-animate="fade-up" data-delay="120">
+                <button class="faq-question" data-faq>
+                  <span>Posso fazer o programa junto com um personal?</span>
+                  <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                  <p>Sim, e funciona bem. Vários alunos usam o FitTech Lab como referência de periodização e mostram pro personal acompanhar a execução. O plano é completo o suficiente pra ser independente, mas não tem nada que impeça a combinação.</p>
+                </div>
+              </div>
+
+              <div class="faq-item" data-animate="fade-up" data-delay="180">
+                <button class="faq-question" data-faq>
+                  <span>O conteúdo é atualizado?</span>
+                  <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                  <p>O ciclo base passa por revisão a cada turma nova (4 vezes ao ano). Quem comprou em turmas anteriores recebe as atualizações do conteúdo que adquiriu. O programa não muda radicalmente, mas pequenos ajustes e materiais extras são incluídos com frequência.</p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      <!-- CTA FINAL / CONTATO -->
-      <section id="contato" class="section cta-section final-cta">
-        <div class="container cta-inner">
-          <div>
-            <h2>Pronto para treinar com método e dados?</h2>
-            <p>
-              Envie uma mensagem para saber quando abre a próxima turma ou
-              garantir sua vaga enquanto ainda está disponível.
-            </p>
+      <!-- ===================== CTA FINAL ===================== -->
+      <section id="contato" class="cta-final-section">
+        <div class="container cta-final-grid" data-animate="fade-up">
+          <div class="cta-final-text">
+            <p class="section-tag">Próximo passo</p>
+            <h2>Ainda tem dúvida? Fala com a gente antes de decidir.</h2>
+            <p>Manda uma mensagem pelo e-mail ou WhatsApp. A equipe do FitTech Lab responde com detalhes sobre o programa, a turma atual e como funciona a entrada.</p>
+            <ul class="cta-reassurance">
+              <li>Turma 2025.2 com vagas abertas agora</li>
+              <li>Acesso liberado em até 24 horas após a compra</li>
+              <li>Pagamento seguro via cartão, boleto ou PIX</li>
+              <li>7 dias de garantia sem questionamentos</li>
+            </ul>
           </div>
-
-          <div class="cta-actions">
-            <a
-              href="mailto:contato@fittechlab.com"
-              class="btn btn-primary full-width"
-            >
-              Falar por e-mail
+          <div class="cta-final-actions">
+            <a href="mailto:contato@fittechlab.com" class="btn btn-primary btn-large full-width">
+              Mandar e-mail
             </a>
             <a
-              href="https://wa.me/5561999999999?text=Quero%20saber%20mais%20sobre%20o%20FitTech%20Lab"
-              class="btn btn-outline full-width"
+              href="https://wa.me/5561999999999?text=Oi%2C%20quero%20saber%20mais%20sobre%20o%20FitTech%20Lab"
+              class="btn btn-outline btn-large full-width"
               target="_blank"
               rel="noreferrer"
             >
               Chamar no WhatsApp
             </a>
+            <p class="cta-response-time">Tempo de resposta médio: menos de 2 horas em dias úteis</p>
           </div>
         </div>
       </section>
+
     </main>
 
+    <!-- ===================== FOOTER ===================== -->
     <footer class="footer">
-      <div class="container footer-inner">
-        <span
-          >© <span id="year"></span> FitTech Lab. Todos os direitos
-          reservados.</span
-        >
-        <span class="footer-meta"
-          >Programa de treinos inteligentes guiados por dados.</span
-        >
+
+      <!-- FOOTER TOPO: marca + redes sociais -->
+      <div class="footer-top">
+        <div class="container footer-top-inner">
+          <div class="footer-brand-col">
+            <div class="footer-brand-row">
+              <svg class="brand-mark-svg footer-svg" viewBox="0 0 38 22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="2,17 7,11 11,5 15,10 19,3 24,8 29,5 36,7"/>
+              </svg>
+              <span class="footer-brand-name">FitTech Lab</span>
+            </div>
+            <p>Programa de treinos periodizados para quem quer evoluir com método, dados e consistência de verdade.</p>
+            <p class="footer-tagline">Performance guiada por dados desde 2021.</p>
+          </div>
+
+          <div class="footer-social-col">
+            <p class="footer-social-title">Acompanhe</p>
+            <div class="footer-social-links">
+              <a href="#" class="social-link" aria-label="Instagram">
+                <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <circle cx="12" cy="12" r="4"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+                Instagram
+              </a>
+              <a href="#" class="social-link" aria-label="YouTube">
+                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M22.5 6.4s-.3-1.8-.9-2.5c-.9-1-1.9-1-2.4-1C16.4 2.8 12 2.8 12 2.8s-4.4 0-7.2.1c-.5.1-1.5.1-2.4 1-.6.7-.9 2.5-.9 2.5S1.2 8.5 1.2 10.7v2c0 2.2.3 4.3.3 4.3s.3 1.8.9 2.5c.9 1 2 .9 2.5 1 1.8.2 7.6.2 7.6.2s4.4 0 7.2-.1c.5-.1 1.5-.1 2.4-1 .6-.7.9-2.5.9-2.5s.3-2.1.3-4.3v-2c-.1-2.1-.3-4.3-.3-4.3zM10 14.6V9.3l5.5 2.7-5.5 2.6z"/>
+                </svg>
+                YouTube
+              </a>
+              <a href="https://wa.me/5561999999999" class="social-link" target="_blank" rel="noreferrer" aria-label="WhatsApp">
+                <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M17.5 14.4c-.3-.1-1.6-.8-1.9-.9-.3-.1-.4-.1-.6.1-.2.3-.6.9-.8 1-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2.1-1.3-.8-.7-1.3-1.6-1.4-1.8-.1-.3 0-.4.1-.5.1-.1.3-.3.4-.5.1-.1.1-.3.2-.4 0-.1 0-.3 0-.4-.1-.1-.6-1.5-.8-2.1-.2-.5-.4-.5-.6-.5h-.5c-.2 0-.4.1-.6.3-.2.2-.7.7-.7 1.7s.7 2 .8 2.1c.1.1 1.4 2.2 3.4 3.1.5.2.9.3 1.2.4.5.2 1 .1 1.3-.1.4-.2 1.2-.5 1.4-1 .2-.5.2-1 .1-1zm-5.5 5.6c-1.6 0-3.2-.4-4.5-1.2l-.3-.2-3.3.9.9-3.2-.2-.3C3.4 14.7 3 12.9 3 11c0-5 4-9 9-9s9 4 9 9-4 9-9 9z"/>
+                </svg>
+                WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- FOOTER NAV: colunas de links -->
+      <div class="footer-nav">
+        <div class="container footer-nav-inner">
+          <div class="footer-col">
+            <h4>Programa</h4>
+            <ul>
+              <li><a href="#sobre">Sobre o método</a></li>
+              <li><a href="#como-funciona">Como funciona</a></li>
+              <li><a href="#programa">Estrutura do ciclo</a></li>
+              <li><a href="#para-quem">Pra quem é</a></li>
+              <li><a href="#depoimentos">Depoimentos</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Planos</h4>
+            <ul>
+              <li><a href="#planos">Fit Essencial</a></li>
+              <li><a href="#planos">Fit Solo</a></li>
+              <li><a href="#planos">Fit Pro</a></li>
+              <li><a href="#faq">Dúvidas frequentes</a></li>
+              <li><a href="#contato">Falar com a equipe</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Contato direto</h4>
+            <ul>
+              <li>
+                <a href="mailto:contato@fittechlab.com" class="footer-contact-link">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                  contato@fittechlab.com
+                </a>
+              </li>
+              <li>
+                <a href="https://wa.me/5561999999999" target="_blank" rel="noreferrer" class="footer-contact-link">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M17.5 14.4c-.3-.1-1.6-.8-1.9-.9-.3-.1-.4-.1-.6.1-.2.3-.6.9-.8 1-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2.1-1.3-.8-.7-1.3-1.6-1.4-1.8-.1-.3 0-.4.1-.5.1-.1.3-.3.4-.5.1-.1.1-.3.2-.4 0-.1 0-.3 0-.4-.1-.1-.6-1.5-.8-2.1-.2-.5-.4-.5-.6-.5h-.5c-.2 0-.4.1-.6.3-.2.2-.7.7-.7 1.7s.7 2 .8 2.1c.1.1 1.4 2.2 3.4 3.1.5.2.9.3 1.2.4.5.2 1 .1 1.3-.1.4-.2 1.2-.5 1.4-1 .2-.5.2-1 .1-1zm-5.5 5.6c-1.6 0-3.2-.4-4.5-1.2l-.3-.2-3.3.9.9-3.2-.2-.3C3.4 14.7 3 12.9 3 11c0-5 4-9 9-9s9 4 9 9-4 9-9 9z"/>
+                  </svg>
+                  WhatsApp direto
+                </a>
+              </li>
+              <li>
+                <a href="#" class="footer-contact-link">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                    <circle cx="12" cy="12" r="4"/>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                  </svg>
+                  @fittechlab
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- FOOTER RODAPÉ -->
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <span>© <span id="year"></span> FitTech Lab. Todos os direitos reservados.</span>
+          <span class="footer-cnpj">CNPJ 00.000.000/0001-00</span>
+          <div class="footer-bottom-links">
+            <a href="#">Termos de uso</a>
+            <a href="#">Política de privacidade</a>
+          </div>
+          <span> Designed by <a href=https://ojeffcodes.com.br/ target=_blank rel="noopener noreferrer">Jefferson Gabriel</a></span>
+        </div>
       </div>
     </footer>
+
+    <!-- BOTÃO VOLTAR AO TOPO -->
+    <button class="back-to-top" id="backToTop" aria-label="Voltar ao topo">↑</button>
 
     <script src="script.js"></script>
   </body>
